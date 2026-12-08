@@ -1,0 +1,10 @@
+A Virtual Enviromentment is ap python environment that is isolated from those in other Python environments.
+
+
+A Fast API application needs it's fast api dependency, Uvicorn and other dependencies as the application grows.
+
+An Artificial Intellligence might not need fastAPI or uvicorn or other dependencies, In that project we might
+need a whole set of new dependencies that are unrelated with the FastAPI application.
+
+An IOT project also has it's own dependencies so Virtual environments helps us to get different sets of independent
+Applications that does not struck each other.
