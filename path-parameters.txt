@@ -1,0 +1,9 @@
+PATH PARAMETERS
+
+-> Path parameters are request parameters that have been attached to the URL.
+-> Path parameters are usually defined as a way to find information based on location.
+/Users/codingwithsourav/documents/python/section1
+
+-> https://www.souravcodes.com/books :- you can write this and see the list of books.
+-> https://www.souravcodes.com/books/book_one :- You cannot write each time to access a particular book from a set of data.
+-> this  is done by a dynamic path parameter.
