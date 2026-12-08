@@ -1,10 +1,28 @@
-A Virtual Enviromentment is ap python environment that is isolated from those in other Python environments.
-
-
-A Fast API application needs it's fast api dependency, Uvicorn and other dependencies as the application grows.
-
-An Artificial Intellligence might not need fastAPI or uvicorn or other dependencies, In that project we might
-need a whole set of new dependencies that are unrelated with the FastAPI application.
+<====> FastAPI <====>
+-> A Virtual Enviromentment is ap python environment that is isolated from those in other Python environments.
+-> A Fast API application needs it's fast api dependency, Uvicorn and other dependencies as the application grows.
+-> An Artificial Intellligence might not need fastAPI or uvicorn or other dependencies, In that project we might
+   need a whole set of new dependencies that are unrelated with the FastAPI application.
 
 An IOT project also has it's own dependencies so Virtual environments helps us to get different sets of independent
 Applications that does not struck each other.
+
+<====> HOW TO INSTALL DEPENDENCIES <====>
+-> Pip is the python package manager.
+-> Pip is used to install and update packages.
+-> You will want to make sure you have the latest version of pip installed.
+
+
+<====> HOW TO SET UP A VIRTUAL ENVIRONMENT <====> 
+
+-> Start by creating a new folder named as FastAPI.
+-> Within out pip we will be checking what dependencies we already have installed.
+-> Python already has an included dependency for virtual environments called venv.
+-> Creating a new FastAPI environment as a virtual environment.
+-> Activating our virtual environment to install our dependencies in.
+
+
+
+-> Go inside the folder and open the terminal.
+-> python -m venv fastapienv (this will make a folder with the env folder named "fastapienv")
+-> fastapienv\Scripts\activate.bat  (this wil active the environment)
